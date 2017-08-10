@@ -93,3 +93,5 @@ RPS: 2724.2
 ```
 
 This is using the "dectris-neggia.so" plugin. Absence of substantial performance penalty combined with the file system saving (4GB for HDF5 vs. 18 GB for CBF; both compressed with bz2 around 3.0GB) closes out any remaining disadvantages to using this format...
+
+Thanks to Kay Diederichs for help with the forkxds scripts; Wolfgang Kabsch for providing the mechanism to make this possible once more... you will need BUILT=20170720 or later for this to work correctly.
